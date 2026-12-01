@@ -1,0 +1,155 @@
+/* カードサプライ研究所 — 新聞風デザイン（大村・唐津モーター新聞と同系統）
+   原則: 色は白・ベージュ・墨基調、アクセント1色、フラット、罫線で区切る
+   文字サイズは3段階、行間1.5、余白は広く、数字は大きく右寄せ */
+
+:root {
+  --paper: #faf6ec;
+  --paper-dark: #f1ead8;
+  --ink: #1c1a17;
+  --ink-light: #5a554b;
+  --accent: #9c2b2e;
+  --rule: #1c1a17;
+  --rule-light: #c9c0aa;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 16px; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
+  line-height: 1.5;
+}
+
+.wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+/* 紙面ヘッダー */
+.masthead {
+  border-bottom: 3px double var(--rule);
+  padding: 24px 0 16px;
+  text-align: center;
+}
+.masthead .site-name {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0;
+}
+.masthead .tagline {
+  font-size: 0.875rem;
+  color: var(--ink-light);
+  margin: 8px 0 0;
+}
+.masthead .dateline {
+  font-size: 0.875rem;
+  color: var(--ink-light);
+  margin-top: 4px;
+}
+
+/* ナビ */
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  border-bottom: 1px solid var(--rule);
+  padding: 12px 0;
+  font-size: 0.875rem;
+}
+.nav a { color: var(--ink); text-decoration: none; }
+.nav a:hover { color: var(--accent); }
+
+/* 見出し */
+h1.page-title {
+  font-size: 1.75rem;
+  margin: 32px 0 8px;
+  line-height: 1.4;
+}
+h2.section {
+  font-size: 1.25rem;
+  border-top: 2px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper-dark);
+  padding: 8px 12px;
+  margin: 32px 0 16px;
+}
+.lede {
+  font-size: 1rem;
+  color: var(--ink-light);
+  margin: 0 0 24px;
+}
+
+/* 記事一覧 */
+.article-list { list-style: none; margin: 0; padding: 0; }
+.article-list li {
+  border-bottom: 1px solid var(--rule-light);
+  padding: 16px 0;
+}
+.article-list a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.article-list a:hover { color: var(--accent); }
+.article-list .summary {
+  font-size: 0.875rem;
+  color: var(--ink-light);
+  margin-top: 4px;
+}
+.article-list .meta {
+  font-size: 0.875rem;
+  color: var(--ink-light);
+}
+
+/* 比較表 */
+table.compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  margin: 16px 0 24px;
+}
+table.compare th, table.compare td {
+  border: 1px solid var(--rule);
+  padding: 8px;
+  vertical-align: top;
+}
+table.compare th { background: var(--paper-dark); text-align: left; }
+table.compare td.num {
+  text-align: right;
+  font-size: 1.25rem;
+  white-space: nowrap;
+}
+table.compare td.num small { font-size: 0.875rem; }
+
+/* 注記・PR表記 */
+.note {
+  font-size: 0.875rem;
+  color: var(--ink-light);
+  border: 1px solid var(--rule-light);
+  padding: 12px 16px;
+  margin: 24px 0;
+}
+.pr-label {
+  display: inline-block;
+  font-size: 0.875rem;
+  border: 1px solid var(--ink);
+  padding: 0 8px;
+  margin-bottom: 8px;
+}
+
+/* フッター */
+.footer {
+  border-top: 3px double var(--rule);
+  margin-top: 48px;
+  padding-top: 16px;
+  font-size: 0.875rem;
+  color: var(--ink-light);
+}
+.footer a { color: var(--ink-light); }
