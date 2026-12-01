@@ -38,19 +38,18 @@ a { color: var(--sky); }
 /* プルンと弾む動き */
 @keyframes purun {
   0% { transform: scale(1, 1); }
-  30% { transform: scale(1.012, 0.988); }
-  55% { transform: scale(0.994, 1.008); }
-  75% { transform: scale(1.003, 0.998); }
+  30% { transform: scale(1.006, 0.994); }
+  55% { transform: scale(0.997, 1.004); }
+  75% { transform: scale(1.0015, 0.999); }
   100% { transform: scale(1, 1); }
 }
 @keyframes floaty {
   0%, 100% { transform: translateY(0) rotate(var(--rot, 0deg)); }
-  50% { transform: translateY(-9px) rotate(var(--rot, 0deg)); }
+  50% { transform: translateY(-4px) rotate(var(--rot, 0deg)); }
 }
 @keyframes pop-in {
-  0% { opacity: 0; transform: scale(0.985) translateY(5px); }
-  70% { opacity: 1; transform: scale(1.003) translateY(0); }
-  100% { opacity: 1; transform: scale(1) translateY(0); }
+  0% { opacity: 0; }
+  100% { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -109,7 +108,7 @@ a { color: var(--sky); }
   border-radius: 50%;
   opacity: 0.85;
   pointer-events: none;
-  animation: floaty 4.5s ease-in-out infinite;
+  animation: floaty 8s ease-in-out infinite;
 }
 .deco.d1 { width: 34px; height: 34px; background: var(--yellow); top: 26px; left: 6%; --rot: 0deg; }
 .deco.d2 { width: 22px; height: 22px; background: var(--sky); top: 74px; right: 8%; --rot: 0deg; animation-delay: 0.8s; }
@@ -215,7 +214,7 @@ a { color: var(--sky); }
   transition: transform 0.15s ease;
   animation: pop-in 0.5s ease backwards;
 }
-.cat-card:hover, .cat-card:active { animation: purun 0.5s ease; }
+.cat-card:hover, .cat-card:active { animation: purun 0.35s ease; }
 .cat-card .cat-img { aspect-ratio: 4 / 3; overflow: hidden; background: var(--cream-dark); }
 .cat-card .cat-img img { width: 100%; height: 100%; object-fit: cover; }
 .cat-card .cat-ph {
@@ -247,7 +246,7 @@ a { color: var(--sky); }
   gap: 8px;
   animation: pop-in 0.5s ease backwards;
 }
-.prod-card:hover { animation: purun 0.55s ease; }
+.prod-card:hover { }
 .rank-badge {
   position: absolute;
   top: -12px; left: -8px;
@@ -324,7 +323,7 @@ a { color: var(--sky); }
   font-size: 1rem;
   transition: background 0.15s ease;
 }
-.buy-btn:hover, .buy-btn:active { animation: purun 0.5s ease; background: var(--coral-dark); }
+.buy-btn:hover, .buy-btn:active { animation: purun 0.35s ease; background: var(--coral-dark); }
 
 /* 方針・本文 */
 .body-card {
@@ -350,7 +349,7 @@ table.compare .mini-btn {
   display: inline-block; background: var(--coral); color: #fff; font-weight: 900;
   border-radius: 999px; padding: 6px 14px; text-decoration: none; font-size: 0.88rem; white-space: nowrap;
 }
-table.compare .mini-btn:hover { animation: purun 0.5s ease; }
+table.compare .mini-btn:hover { background: var(--coral-dark); }
 
 /* 注記・PR */
 .note {
