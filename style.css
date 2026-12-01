@@ -38,9 +38,9 @@ a { color: var(--sky); }
 /* プルンと弾む動き */
 @keyframes purun {
   0% { transform: scale(1, 1); }
-  30% { transform: scale(1.07, 0.9); }
-  55% { transform: scale(0.95, 1.06); }
-  75% { transform: scale(1.02, 0.98); }
+  30% { transform: scale(1.03, 0.97); }
+  55% { transform: scale(0.985, 1.02); }
+  75% { transform: scale(1.008, 0.995); }
   100% { transform: scale(1, 1); }
 }
 @keyframes floaty {
@@ -48,8 +48,8 @@ a { color: var(--sky); }
   50% { transform: translateY(-9px) rotate(var(--rot, 0deg)); }
 }
 @keyframes pop-in {
-  0% { opacity: 0; transform: scale(0.85) translateY(14px); }
-  70% { opacity: 1; transform: scale(1.03) translateY(-2px); }
+  0% { opacity: 0; transform: scale(0.96) translateY(8px); }
+  70% { opacity: 1; transform: scale(1.008) translateY(-1px); }
   100% { opacity: 1; transform: scale(1) translateY(0); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -93,7 +93,7 @@ a { color: var(--sky); }
   border-radius: 999px;
   padding: 4px 13px;
 }
-.topnav a:hover { animation: purun 0.5s ease; border-color: var(--yellow); }
+.topnav a:hover { border-color: var(--yellow); }
 
 /* ヒーロー */
 .hero {
