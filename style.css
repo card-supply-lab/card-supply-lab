@@ -61,9 +61,10 @@ a { color: var(--sky); }
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  max-width: 1080px;
-  margin: 0 auto;
-  padding: 14px 20px 4px;
+  background: #fff;
+  border-bottom: 2px solid var(--line);
+  margin: 0;
+  padding: 12px max(20px, calc((100% - 1040px) / 2)) 10px;
 }
 .logo {
   font-weight: 900;
