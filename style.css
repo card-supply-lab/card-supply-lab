@@ -349,6 +349,10 @@ a { color: var(--sky); }
 .verdict ul { margin: 0 0 14px; padding-left: 1.2em; }
 .verdict li { margin-bottom: 6px; word-break: auto-phrase; }
 .verdict .v-name { font-weight: 900; }
+.verdict .v-list { list-style: none; padding-left: 0; }
+.verdict .v-list li { font-size: 1.05rem; margin-bottom: 10px; }
+.verdict .v-use { font-weight: 900; }
+.verdict .v-sub { color: var(--ink-light); font-size: 0.9rem; white-space: nowrap; }
 .cta-btn {
   display: block;
   text-align: center;
