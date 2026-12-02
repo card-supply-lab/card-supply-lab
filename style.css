@@ -340,8 +340,10 @@ a { color: var(--sky); }
 /* 比較表 */
 .table-wrap { overflow-x: auto; background: var(--card-bg); border: 2px solid var(--line); border-radius: 22px; }
 table.compare { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 0.92rem; }
-table.compare th, table.compare td { padding: 12px 14px; border-bottom: 2px solid var(--line); text-align: left; vertical-align: top; }
+table.compare th, table.compare td { padding: 12px 14px; border-bottom: 2px solid var(--line); text-align: left; vertical-align: top; word-break: auto-phrase; }
 table.compare thead th { background: var(--cream-dark); font-size: 0.98rem; }
+table.compare thead th .th-img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; margin-bottom: 8px; background: #fff; }
+table.compare td small { display: inline-block; margin-top: 2px; }
 table.compare th.row-h { background: var(--cream); font-weight: 900; white-space: nowrap; }
 table.compare td .yen { font-weight: 900; color: var(--coral-dark); font-size: 1.15rem; white-space: nowrap; }
 table.compare td .star { color: #f5b301; font-weight: 900; white-space: nowrap; }
