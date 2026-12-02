@@ -129,11 +129,28 @@ a { color: var(--sky); }
 @media (max-width: 640px) { .deco.d3, .deco.d4 { display: none; } }
 
 .hero h1.site-title {
-  font-size: clamp(2.1rem, 9.2vw, 4.6rem);
+  display: inline-block;
+  background: #fff;
+  border: 3px solid var(--ink);
+  border-radius: 26px;
+  box-shadow: 0 6px 0 rgba(43, 43, 43, 0.9);
+  padding: 16px 30px 20px;
+  font-size: clamp(2rem, 8.6vw, 4.2rem);
   font-weight: 900;
   letter-spacing: 0.02em;
   line-height: 1.25;
-  margin: 6px 0 10px;
+  margin: 10px 0 16px;
+  position: relative;
+}
+.hero h1.site-title::after {
+  content: "";
+  position: absolute;
+  left: 30px;
+  right: 30px;
+  bottom: 10px;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--coral) 0 25%, var(--sky) 25% 50%, var(--mint) 50% 75%, var(--yellow) 75% 100%);
 }
 .hero h1.site-title .t-coral { color: var(--coral); }
 .hero h1.site-title .t-sky { color: var(--sky); }
