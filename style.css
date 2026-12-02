@@ -388,7 +388,7 @@ a { color: var(--sky); }
 .pick-price { font-size: 1.3rem; font-weight: 900; }
 .big-num { font-size: 1.18em; font-weight: 900; color: var(--coral-dark); }
 .pick-ng { color: #C93A2E; font-weight: 700; margin: 0 0 10px; word-break: auto-phrase; }
-.pick-ng .ng-label { background: #C93A2E; color: #fff; border-radius: 8px; padding: 1px 8px; font-size: 0.82rem; font-weight: 900; margin-right: 6px; white-space: nowrap; }
+.pick-ng .ng-label { display: block; width: fit-content; background: #C93A2E; color: #fff; border-radius: 8px; padding: 1px 8px; font-size: 0.82rem; font-weight: 900; margin-bottom: 4px; white-space: nowrap; }
 .pick-desc { margin: 0 0 10px; word-break: auto-phrase; }
 @media (max-width: 560px) {
   .pick { flex-direction: column; }
