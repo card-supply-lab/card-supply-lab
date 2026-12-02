@@ -388,14 +388,16 @@ a { color: var(--sky); }
 .pick-list { display: grid; gap: 14px; }
 .pick {
   display: flex;
-  gap: 14px;
+  flex-direction: column;
+  gap: 10px;
   background: #fff;
   border: 2px solid var(--line);
   border-radius: 22px;
   padding: 14px;
-  align-items: flex-start;
 }
-.pick img { width: 104px; height: 104px; object-fit: cover; border-radius: 14px; flex: none; }
+.pick-head { display: flex; align-items: baseline; gap: 10px; margin: 0; flex-wrap: wrap; }
+.pick-body { display: flex; gap: 14px; align-items: flex-start; }
+.pick-body img { width: 104px; height: 104px; object-fit: cover; border-radius: 14px; flex: none; }
 .pick-rank { font-size: 1.7rem; font-weight: 900; color: var(--coral-dark); margin: 0 0 2px; line-height: 1.1; }
 .pick-name { font-size: 1.15rem; font-weight: 900; margin: 0 0 2px; word-break: auto-phrase; }
 .pick-meta { font-size: 0.95rem; margin: 0 0 6px; }
@@ -405,8 +407,8 @@ a { color: var(--sky); }
 .pick-ng .ng-label { display: block; width: fit-content; background: #C93A2E; color: #fff; border-radius: 8px; padding: 1px 8px; font-size: 0.82rem; font-weight: 900; margin-bottom: 4px; white-space: nowrap; }
 .pick-desc { margin: 0 0 10px; word-break: auto-phrase; }
 @media (max-width: 560px) {
-  .pick { flex-direction: column; }
-  .pick img { width: 100%; height: 150px; }
+  .pick-body { flex-direction: column; }
+  .pick-body img { width: 100%; height: 150px; }
 }
 .pick .mini-btn {
   display: inline-block;
