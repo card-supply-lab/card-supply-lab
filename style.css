@@ -366,6 +366,36 @@ a { color: var(--sky); }
 }
 .cta-btn:hover, .cta-btn:active { animation: purun 0.35s ease; background: var(--coral-dark); }
 .cta-note { font-size: 0.8rem; color: var(--ink-light); text-align: center; margin: 8px 0 0; }
+/* おすすめピック（記事冒頭のランキング） */
+.pick-list { display: grid; gap: 14px; }
+.pick {
+  display: flex;
+  gap: 14px;
+  background: #fff;
+  border: 2px solid var(--line);
+  border-radius: 22px;
+  padding: 14px;
+  align-items: flex-start;
+}
+.pick img { width: 104px; height: 104px; object-fit: cover; border-radius: 14px; flex: none; }
+.pick-rank { font-size: 1.25rem; font-weight: 900; color: var(--coral-dark); margin: 0 0 2px; }
+.pick-name { font-size: 1.1rem; font-weight: 900; margin: 0 0 2px; word-break: auto-phrase; }
+.pick-meta { font-size: 0.9rem; color: var(--ink-light); margin: 0 0 6px; }
+.pick-desc { margin: 0 0 10px; word-break: auto-phrase; }
+@media (max-width: 560px) {
+  .pick img { width: 84px; height: 84px; }
+}
+.pick .mini-btn {
+  display: inline-block;
+  background: var(--coral);
+  color: #fff;
+  font-weight: 900;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
+.pick .mini-btn:hover { background: var(--coral-dark); }
 .caution {
   background: #FFF1EC;
   border: 3px solid var(--coral);
