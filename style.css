@@ -366,6 +366,10 @@ a { color: var(--sky); }
 }
 .cta-btn:hover, .cta-btn:active { animation: purun 0.35s ease; background: var(--coral-dark); }
 .cta-note { font-size: 0.8rem; color: var(--ink-light); text-align: center; margin: 8px 0 0; }
+/* 強調マーカー */
+.hl { background: linear-gradient(transparent 52%, #FFE066 52%); padding: 0 2px; }
+.page-hero h1 .hl { font-size: 1.12em; }
+
 /* おすすめピック（記事冒頭のランキング） */
 .pick-list { display: grid; gap: 14px; }
 .pick {
