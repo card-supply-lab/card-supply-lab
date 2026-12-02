@@ -337,6 +337,42 @@ a { color: var(--sky); }
 .body-card h3 { margin: 18px 0 8px; font-size: 1.05rem; }
 .body-card h3:first-child { margin-top: 0; }
 
+/* 結論ボックス・目次・CTA（記事テンプレート用） */
+.pr-line { max-width: 1080px; margin: 0 auto; padding: 10px 20px 0; font-size: 0.8rem; color: var(--ink-light); text-align: center; }
+.verdict {
+  background: #fff;
+  border: 3px solid var(--yellow);
+  border-radius: 22px;
+  padding: 18px 20px;
+}
+.verdict h2 { font-size: 1.15rem; font-weight: 900; margin: 0 0 10px; word-break: auto-phrase; }
+.verdict ul { margin: 0 0 14px; padding-left: 1.2em; }
+.verdict li { margin-bottom: 6px; word-break: auto-phrase; }
+.verdict .v-name { font-weight: 900; }
+.cta-btn {
+  display: block;
+  text-align: center;
+  background: var(--coral);
+  color: #fff;
+  font-weight: 900;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 12px 14px;
+  font-size: 1rem;
+}
+.cta-btn:hover, .cta-btn:active { animation: purun 0.35s ease; background: var(--coral-dark); }
+.cta-note { font-size: 0.8rem; color: var(--ink-light); text-align: center; margin: 8px 0 0; }
+.toc {
+  background: var(--card-bg);
+  border: 2px solid var(--line);
+  border-radius: 22px;
+  padding: 14px 20px;
+}
+.toc p { font-weight: 900; margin: 0 0 6px; }
+.toc ol { margin: 0; padding-left: 1.4em; }
+.toc li { margin-bottom: 4px; word-break: auto-phrase; }
+.toc a { color: var(--ink); text-decoration: none; font-weight: 700; }
+
 /* 比較表 */
 .table-wrap { overflow-x: auto; background: var(--card-bg); border: 2px solid var(--line); border-radius: 22px; }
 table.compare { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 0.92rem; }
