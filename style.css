@@ -362,6 +362,16 @@ a { color: var(--sky); }
 }
 .cta-btn:hover, .cta-btn:active { animation: purun 0.35s ease; background: var(--coral-dark); }
 .cta-note { font-size: 0.8rem; color: var(--ink-light); text-align: center; margin: 8px 0 0; }
+.caution {
+  background: #FFF1EC;
+  border: 3px solid var(--coral);
+  border-radius: 22px;
+  padding: 18px 20px;
+}
+.caution h2 { font-size: 1.15rem; font-weight: 900; margin: 0 0 10px; word-break: auto-phrase; }
+.caution ul { margin: 0; padding-left: 1.2em; }
+.caution li { margin-bottom: 6px; word-break: auto-phrase; }
+.caution .c-name { font-weight: 900; }
 .toc {
   background: var(--card-bg);
   border: 2px solid var(--line);
