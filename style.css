@@ -154,16 +154,16 @@ a { color: var(--sky); }
   max-width: 1080px;
   margin: 0 auto;
   padding: 26px 20px 4px;
-  text-align: center;
+  text-align: left;
 }
 .page-hero h1 {
-  font-size: clamp(1.7rem, 6vw, 2.6rem);
+  font-size: clamp(1.45rem, 6vw, 2.6rem);
   font-weight: 900;
   line-height: 1.35;
   margin: 4px 0 8px;
   word-break: auto-phrase;
 }
-.page-hero .lede { color: var(--ink-light); max-width: 680px; margin: 0 auto; word-break: auto-phrase; }
+.page-hero .lede { color: var(--ink); max-width: 680px; margin: 0; word-break: auto-phrase; }
 
 /* セクション */
 .section {
@@ -338,7 +338,7 @@ a { color: var(--sky); }
 .body-card h3:first-child { margin-top: 0; }
 
 /* 結論ボックス・目次・CTA（記事テンプレート用） */
-.pr-line { max-width: 1080px; margin: 0 auto; padding: 10px 20px 0; font-size: 0.8rem; color: var(--ink-light); text-align: center; }
+.pr-line { max-width: 1080px; margin: 0 auto; padding: 10px 20px 0; font-size: 0.8rem; color: var(--ink-light); text-align: left; }
 .verdict {
   background: #fff;
   border: 3px solid var(--yellow);
@@ -386,12 +386,13 @@ a { color: var(--sky); }
 .pick-name { font-size: 1.15rem; font-weight: 900; margin: 0 0 2px; word-break: auto-phrase; }
 .pick-meta { font-size: 0.95rem; margin: 0 0 6px; }
 .pick-price { font-size: 1.3rem; font-weight: 900; }
-.big-num { font-size: 1.18em; font-weight: 900; color: var(--coral-dark); white-space: nowrap; }
+.big-num { font-size: 1.18em; font-weight: 900; color: var(--coral-dark); }
 .pick-ng { color: #C93A2E; font-weight: 700; margin: 0 0 10px; word-break: auto-phrase; }
 .pick-ng .ng-label { background: #C93A2E; color: #fff; border-radius: 8px; padding: 1px 8px; font-size: 0.82rem; font-weight: 900; margin-right: 6px; white-space: nowrap; }
 .pick-desc { margin: 0 0 10px; word-break: auto-phrase; }
 @media (max-width: 560px) {
-  .pick img { width: 84px; height: 84px; }
+  .pick { flex-direction: column; }
+  .pick img { width: 100%; height: 150px; }
 }
 .pick .mini-btn {
   display: inline-block;
