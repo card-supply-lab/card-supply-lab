@@ -382,9 +382,13 @@ a { color: var(--sky); }
   align-items: flex-start;
 }
 .pick img { width: 104px; height: 104px; object-fit: cover; border-radius: 14px; flex: none; }
-.pick-rank { font-size: 1.25rem; font-weight: 900; color: var(--coral-dark); margin: 0 0 2px; }
-.pick-name { font-size: 1.1rem; font-weight: 900; margin: 0 0 2px; word-break: auto-phrase; }
-.pick-meta { font-size: 0.9rem; color: var(--ink-light); margin: 0 0 6px; }
+.pick-rank { font-size: 1.7rem; font-weight: 900; color: var(--coral-dark); margin: 0 0 2px; line-height: 1.1; }
+.pick-name { font-size: 1.15rem; font-weight: 900; margin: 0 0 2px; word-break: auto-phrase; }
+.pick-meta { font-size: 0.95rem; margin: 0 0 6px; }
+.pick-price { font-size: 1.3rem; font-weight: 900; }
+.big-num { font-size: 1.18em; font-weight: 900; color: var(--coral-dark); white-space: nowrap; }
+.pick-ng { color: #C93A2E; font-weight: 700; margin: 0 0 10px; word-break: auto-phrase; }
+.pick-ng .ng-label { background: #C93A2E; color: #fff; border-radius: 8px; padding: 1px 8px; font-size: 0.82rem; font-weight: 900; margin-right: 6px; white-space: nowrap; }
 .pick-desc { margin: 0 0 10px; word-break: auto-phrase; }
 @media (max-width: 560px) {
   .pick img { width: 84px; height: 84px; }
