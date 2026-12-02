@@ -160,6 +160,7 @@ a { color: var(--sky); }
   font-weight: 800;
   margin: 0 auto 8px;
   max-width: 720px;
+  text-align: left;
   word-break: auto-phrase;
 }
 .hero-tagline .hl {
@@ -170,7 +171,8 @@ a { color: var(--sky); }
   color: var(--ink-light);
   font-size: 0.92rem;
   margin: 0 auto;
-  max-width: 640px;
+  max-width: 720px;
+  text-align: left;
   word-break: auto-phrase;
 }
 
