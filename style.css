@@ -93,6 +93,13 @@ a { color: var(--sky); }
   padding: 4px 13px;
 }
 .topnav a:hover { border-color: var(--yellow); }
+.logo { white-space: nowrap; }
+@media (max-width: 720px) {
+  .topbar { flex-direction: column; align-items: stretch; gap: 8px; }
+  .logo { font-size: 1.05rem; }
+  .topnav { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+  .topnav a { white-space: nowrap; flex: none; }
+}
 
 /* ヒーロー */
 .hero {
