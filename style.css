@@ -526,3 +526,7 @@ table.compare .mini-btn:hover { background: var(--coral-dark); }
 /* 順位バッジを写真に重ねない（2026-12-11） */
 .prod-card .rank-badge { position: static; grid-column: 2; justify-self: start; min-width: 40px; height: 40px; font-size: 1.1rem; }
 .prod-card .prod-img { grid-row: 1 / span 8; }
+
+/* 順位バッジは元の位置、写真を下げる（2026-12-11） */
+.prod-card .rank-badge { position: absolute; top: -12px; left: -8px; min-width: 52px; height: 52px; font-size: 1.25rem; }
+.prod-card .prod-img { margin-top: 22px; }
