@@ -510,3 +510,15 @@ table.compare .mini-btn:hover { background: var(--coral-dark); }
 }
 .footer .foot-logo { font-weight: 900; color: var(--ink); font-size: 1rem; }
 .footer a { color: var(--ink-light); }
+
+/* 横型リストカード（2026-12-11） */
+.prod-grid { grid-template-columns: 1fr; }
+@media (min-width: 901px) { .prod-grid { grid-template-columns: repeat(2, 1fr); } }
+.prod-card { display: grid; grid-template-columns: 168px 1fr; column-gap: 16px; row-gap: 6px; align-content: start; }
+.prod-card .prod-img { grid-row: 1 / span 7; aspect-ratio: 1 / 1; }
+.prod-card .buy-btn { grid-column: 1 / -1; }
+@media (max-width: 560px) {
+  .prod-card { grid-template-columns: 132px 1fr; column-gap: 12px; padding: 14px; }
+}
+.pick-body img { width: 140px; height: 140px; }
+@media (max-width: 560px) { .pick-body img { width: 120px; height: 120px; } }
