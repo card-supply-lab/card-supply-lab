@@ -522,3 +522,7 @@ table.compare .mini-btn:hover { background: var(--coral-dark); }
 }
 .pick-body img { width: 140px; height: 140px; }
 @media (max-width: 560px) { .pick-body img { width: 120px; height: 120px; } }
+
+/* 順位バッジを写真に重ねない（2026-12-11） */
+.prod-card .rank-badge { position: static; grid-column: 2; justify-self: start; min-width: 40px; height: 40px; font-size: 1.1rem; }
+.prod-card .prod-img { grid-row: 1 / span 8; }
