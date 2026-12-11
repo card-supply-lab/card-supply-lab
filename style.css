@@ -535,3 +535,11 @@ table.compare .mini-btn:hover { background: var(--coral-dark); }
 .prod-card .rank-badge { position: absolute; top: -12px; left: -8px; grid-column: auto; justify-self: auto; }
 .prod-card .cat-chip { justify-self: start; }
 .prod-card .prod-img { align-self: start; }
+
+/* 写真を大きく・空白をなくす（2026-12-11） */
+.prod-card { grid-template-columns: 184px 1fr; }
+.prod-card .prod-img { align-self: stretch; aspect-ratio: auto; min-height: 184px; display: flex; align-items: center; }
+@media (max-width: 560px) {
+  .prod-card { grid-template-columns: 148px 1fr; }
+  .prod-card .prod-img { min-height: 148px; }
+}
