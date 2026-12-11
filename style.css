@@ -546,3 +546,7 @@ table.compare .mini-btn:hover { background: var(--coral-dark); }
 
 /* バッジと写真を完全に離す（2026-12-11） */
 .prod-card .prod-img { margin-top: 36px; }
+
+/* 写真カラムを広げる（2026-12-11） */
+.prod-card { grid-template-columns: 42% 1fr; }
+.prod-card .prod-img img { width: 100%; height: auto; }
