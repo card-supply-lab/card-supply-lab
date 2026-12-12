@@ -550,3 +550,9 @@ table.compare .mini-btn:hover { background: var(--coral-dark); }
 /* 写真カラムを広げる（2026-12-11） */
 .prod-card { grid-template-columns: 42% 1fr; }
 .prod-card .prod-img img { width: 100%; height: auto; }
+
+/* 特集カード全体をリンク化（2026-12-12） */
+a.feature-card { display: block; text-decoration: none; color: inherit; cursor: pointer; }
+a.feature-card:hover { border-color: #ff8a7a; }
+a.feature-card .feature-btn { display: inline-block; margin-top: 10px; padding: 10px 22px; border-radius: 999px; background: #ff6b5e; color: #fff; font-weight: 700; font-size: 1rem; }
+a.feature-card:hover .feature-btn { background: #f05243; }
